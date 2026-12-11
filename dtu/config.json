@@ -1,0 +1,13 @@
+{
+  "data_root": "../datasets/SampleSet/MVS Data",
+  "camera_folder": "Calibration/cal18",
+  "lighting": 3,
+  "blur_sigmas_px": [
+    0,
+    2
+  ],
+  "pairs_per_separation_group": 10,
+  "seed": 42,
+  "outlier_distance_scan_units": 5.0,
+  "matlab_executable": "matlab"
+}

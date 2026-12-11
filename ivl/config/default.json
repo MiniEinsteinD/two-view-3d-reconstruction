@@ -1,0 +1,70 @@
+{
+  "seed": 42,
+  "objects": [
+    "Empire Vase",
+    "Jeep",
+    "Statue",
+    "Bicycle",
+    "Hydrant"
+  ],
+  "image_size": [
+    1920,
+    1080
+  ],
+  "sensor_mm": [
+    32,
+    18
+  ],
+  "focal_mm": 35,
+  "features": 2000,
+  "trials": 1500,
+  "sampson_px": 1.5,
+  "reprojection_px": 3,
+  "success_points": 8,
+  "grid_px": 64,
+  "surface_samples": 60000,
+  "coverage_fraction": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "pairs_per_bin": 4,
+  "angle_bins": {
+    "small": [
+      5,
+      15
+    ],
+    "moderate": [
+      15,
+      30
+    ],
+    "large": [
+      30,
+      50
+    ]
+  },
+  "min_shared_samples": 64,
+  "min_overlap_fraction": 0.15,
+  "min_reference_parallax_deg": 1,
+  "visibility_depth_fraction": 0.0001,
+  "pose_tolerance_deg": 0.02,
+  "position_tolerance_fraction": 0.0001,
+  "training_pairs_per_bin": 2,
+  "representatives": [
+    "Empire Vase",
+    "Jeep"
+  ],
+  "engine": "auto",
+  "matlab_executable": "matlab",
+  "mesh_overrides": {},
+  "object_aliases": {},
+  "condition_overrides": {},
+  "native_conditions": [
+    "ms",
+    "fs-mb",
+    "fs-dof"
+  ],
+  "validate_look_deg": 0.25,
+  "mask_iou_min": 0.75,
+  "plot_dpi": 300
+}

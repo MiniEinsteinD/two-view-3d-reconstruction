@@ -1,0 +1,46 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw datasets (preserve original downloaded names)
+/SampleSet/
+/IVL-SYNTHSFM-v2/
+/datasets/*
+!/datasets/README.md
+
+# Archived results (track index only)
+/results/*
+!/results/README.md
+
+# Generated experiment outputs
+/dtu/results/
+work/
+cache/
+IVL_TwoView_Output/
+IVL_MATLAB_Fresh/
+IVL_Python_Fresh/
+.running.lock
+
+# Archives and backups
+*.zip
+Backup_*/
+work_previous_*/
+results_previous_*/
+
+# Research documents submitted separately
+*.pdf
+*.docx
+*.pptx
+
+# Editor, system and environment files
+.vscode/
+.idea/
+*.asv
+Thumbs.db
+.DS_Store
+desktop.ini
+.env
+.env.*

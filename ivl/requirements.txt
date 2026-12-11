@@ -1,0 +1,12 @@
+numpy==2.2.6
+scipy==1.15.3
+opencv-python-headless==4.11.0.86
+scikit-learn==1.6.1
+matplotlib==3.10.3
+pandas==2.2.3
+Pillow==11.2.1
+open3d==0.19.0; platform_system != "Linux"
+open3d-cpu==0.19.0; platform_system == "Linux" and platform_machine == "x86_64"
+open3d==0.19.0; platform_system == "Linux" and platform_machine != "x86_64"
+threadpoolctl==3.6.0
+mapbox-earcut==1.0.3
