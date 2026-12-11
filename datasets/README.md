@@ -32,7 +32,7 @@ Run the DTU commands from `dtu/`. If the dataset is stored elsewhere, change onl
 
 ## 2. IVL-SYNTHSFM-v2
 
-Download version 1 of the [official dataset release](https://doi.org/10.17632/fnxy8z8894.1), published by Davide Marelli, Simone Bianco and Gianluigi Ciocca. The experiment uses all five objects: Empire Vase, Jeep, Statue, Bicycle and Hydrant. Preserve the original object directory names, reference OBJ meshes, `scene.csv` files, acquisition-condition images and `cameras.csv` pose tables.
+Download version 2 of the [official dataset release](https://doi.org/10.17632/fnxy8z8894.1), published by Davide Marelli, Simone Bianco and Gianluigi Ciocca. The experiment uses all five objects: Empire Vase, Jeep, Statue, Bicycle and Hydrant. Preserve the original object directory names, reference OBJ meshes, `scene.csv` files, acquisition-condition images and `cameras.csv` pose tables.
 
 Extract the dataset inside `datasets/` so that it is located at `datasets/IVL-SYNTHSFM-v2/`. The runner also accepts the original dataset ZIP as input and extracts it into its output cache; in that case use `--dataset-root "..\datasets\IVL-SYNTHSFM-v2.zip"`. The primary experiment uses clean fixed-sun images, Gaussian blur, half resolution, moving sun, native motion blur and depth of field. The full protocol includes 60 pairs, 1,080 primary attempts and 600 control jobs.
 
